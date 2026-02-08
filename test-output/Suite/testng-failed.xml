@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="methods" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" parallel="methods" name="Test(failed)">
+    <classes>
+      <class name="tests.negativeEnrollTest">
+        <methods>
+          <include name="testnm"/>
+          <include name="testConfig"/>
+          <include name="beforeMethod"/>
+          <include name="testTwo"/>
+          <include name="suiteTeardown"/>
+          <include name="classTearDown"/>
+          <include name="testTso"/>
+          <include name="testTearDown"/>
+          <include name="afterMethod"/>
+          <include name="suiteSetup"/>
+        </methods>
+      </class> <!-- tests.negativeEnrollTest -->
+      <class name="tests.PracticeNG">
+        <methods>
+          <include name="afterTest"/>
+          <include name="afterSuite"/>
+        </methods>
+      </class> <!-- tests.PracticeNG -->
+      <class name="tests.EnrollNowTest">
+        <methods>
+          <include name="testConfig"/>
+          <include name="tearDown"/>
+          <include name="suiteTeardown"/>
+          <include name="classTearDown"/>
+          <include name="testx"/>
+          <include name="testTearDown"/>
+          <include name="suiteSetup"/>
+          <include name="before"/>
+        </methods>
+      </class> <!-- tests.EnrollNowTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
